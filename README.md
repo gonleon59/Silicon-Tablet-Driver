@@ -95,6 +95,8 @@ Results apply to this build and environment. Physical landscape positioning was 
 
 Adobe pressure/eraser support, clean-account installation, a full sleep/wake/reboot/login cycle, and repeated physical USB/dock reconnection remain unverified. One discard-and-quit dialog branch remains unconfirmed. A changed public identity or signing method needs fresh validation. Production readiness and hardware certification are not claimed.
 
+Development process pilot: [Spec Kit setup and sleep/USB verification](docs/SPEC_KIT.md).
+
 ## Build from source
 
 Requirements: .NET 10 SDK, Xcode Command Line Tools with Swift, Bash 4+, and GNU coreutils. The SDK policy is defined in global.json.

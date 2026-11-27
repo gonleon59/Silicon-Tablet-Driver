@@ -1,0 +1,2 @@
+# Development tooling only; never a driver/runtime dependency.
+specify-cli==1.4.5

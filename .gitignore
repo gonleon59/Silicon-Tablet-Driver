@@ -33,3 +33,10 @@ BenchmarkDotNet.Artifacts/
 *.p12
 *.pfx
 *.key
+
+# Spec Kit: commit generated skills, exclude other local agent data
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/speckit-*/
+/.codex/
